@@ -6,8 +6,17 @@ const allPosts = (await getCollection('blog'));
 ---
 <BaseLayout title="blog">
 <h1>Les nouvelles du projet</h1>
-<p>bientôt...</p>
-<!-- <ul>
-	{allPosts.map((post) => <li><a href={`/blog/${post.id}`}>{post.data.title} + {post.id}</a></li>)}
-</ul> -->
+
+<ul role="list">
+	{allPosts.map((post) => <li><a href={`/blog/${post.id}`}>{post.data.title}</a></li>)}
+</ul>
 </BaseLayout>
+
+<style>
+	@layer page{
+	
+		a {
+			text-decoration: none;
+		}
+	}
+</style>

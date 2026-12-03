@@ -48,7 +48,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 			<div class="accroche">
 				<p>super-parent<br>cherche<br>solidarité</p>
 				<a class="button-empty" href="/hub">Entrez</a>
-				<div><a href="https://buy.stripe.com/3cI8wO4X4bhyeJs7X4bwk00" target="_blank" rel="noopener noreferrer">Soutenir l'initiative &#8599;</a></div>
 			</div>
 			
 		</div>
@@ -59,11 +58,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 		</div>
 	</section>
 	<section class="side-content">
-		<h2>Financement participatif</h2>
-		<p>Le club parentalité fait partie d'un vaste programme pour lutter contre le délitement de notre société.</p>
-		<p>Nous lançons une campagne de financement participatif pour le lancer.</p>
-		<p>Si vous vous sentez l'âme d'un contributeur - d'une contributrice pour cette fin d'année, nous vous en serions éternellement reconnaissant.</p>
-		<iframe height="300px" src="https://fr.ulule.com/ureic/widget.html"></iframe>
+		<article class="crowdfunding">
+			<h2>Financement participatif</h2>
+			<p>Le club parentalité fait partie d'un vaste programme pour lutter contre le délitement de notre société.</p>
+			<p>Nous lançons une campagne de financement participatif pour le lancer.</p>
+			<p>Si vous vous sentez l'âme d'un contributeur - d'une contributrice pour cette fin d'année, nous vous en serions éternellement reconnaissant.</p>
+			<iframe height="300px" src="https://fr.ulule.com/ureic/widget.html"></iframe>
+		</article>
 	</section>
 </div>
 </BaseLayout>
@@ -75,8 +76,20 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 			flex-direction: column;
 			align-items: center;
 			justify-content: space-around;
+			gap: var(--space-md);
 			@media screen and (min-width: 750px) {
 				flex-direction: row;
+			}
+			.side-content {
+				max-width: 450px;
+				.crowdfunding {
+					background-color: var(--color-bg-surface);
+					padding: var(--space-sm);
+					iframe {
+						margin: var(--space-sm) auto;
+						display: block;
+					}
+				}
 			}
 		}
 		.top-accueil {

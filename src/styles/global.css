@@ -50,6 +50,8 @@
 
   body {
     background-color: var(--color-bg-canvas);
+    max-width: 1400px;
+    margin: 0 auto;
   }
 
   header {
