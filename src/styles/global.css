@@ -62,14 +62,7 @@
       max-width: 100%;
     }
   }
-  footer {
-    min-height: 10vh;
-    align-items: center;
-    .mentions-legales {
-      display: flex;
-      flex-direction: column;
-    }
-  }
+  
   .button-primary {
     display: inline-block;
     text-decoration: none;
